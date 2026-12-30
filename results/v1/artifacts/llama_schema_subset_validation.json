@@ -1,0 +1,274 @@
+{
+  "entities": {
+    "davina": [
+      "Davina",
+      "Company"
+    ],
+    "kesilo": [
+      "Kesilo",
+      "City"
+    ],
+    "riveto": [
+      "Riveto",
+      "Person"
+    ],
+    "corora": [
+      "Corora",
+      "Company"
+    ],
+    "velari": [
+      "Velari",
+      "Person"
+    ],
+    "rivora": [
+      "Rivora",
+      "Company"
+    ],
+    "corari": [
+      "Corari",
+      "Product"
+    ],
+    "renava": [
+      "Renava",
+      "Company"
+    ],
+    "zarina": [
+      "Zarina",
+      "Company"
+    ],
+    "melora": [
+      "Melora",
+      "Person"
+    ],
+    "loreko": [
+      "Loreko",
+      "Product"
+    ],
+    "toreko": [
+      "Toreko",
+      "Company"
+    ],
+    "veleko": [
+      "Veleko",
+      "Company"
+    ],
+    "sanari": [
+      "Sanari",
+      "City"
+    ],
+    "balava": [
+      "Balava",
+      "Person"
+    ],
+    "lorina": [
+      "Lorina",
+      "Company"
+    ],
+    "davuma": [
+      "Davuma",
+      "City"
+    ],
+    "balora": [
+      "Balora",
+      "City"
+    ],
+    "fenari": [
+      "Fenari",
+      "Country"
+    ],
+    "melina": [
+      "Melina",
+      "Person"
+    ],
+    "kesari": [
+      "Kesari",
+      "Company"
+    ],
+    "balina": [
+      "Balina",
+      "Person"
+    ],
+    "zaruma": [
+      "Zaruma",
+      "City"
+    ],
+    "zarava": [
+      "Zarava",
+      "Person"
+    ],
+    "mirilo": [
+      "Mirilo",
+      "Person"
+    ],
+    "sanora": [
+      "Sanora",
+      "Person"
+    ]
+  },
+  "checked": [
+    {
+      "doc_id": "doc_001",
+      "triple": {
+        "subject": "Davina",
+        "predicate": "headquarteredIn",
+        "object": "Kesilo"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_001",
+      "triple": {
+        "subject": "Riveto",
+        "predicate": "worksFor",
+        "object": "Corora"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_001",
+      "triple": {
+        "subject": "Velari",
+        "predicate": "leads",
+        "object": "Zarina"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_001",
+      "triple": {
+        "subject": "Renava",
+        "predicate": "makes",
+        "object": "Corari"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_002",
+      "triple": {
+        "subject": "Melora",
+        "predicate": "worksFor",
+        "object": "Davina"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_002",
+      "triple": {
+        "subject": "Toreko",
+        "predicate": "makes",
+        "object": "Loreko"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_002",
+      "triple": {
+        "subject": "Veleko",
+        "predicate": "headquarteredIn",
+        "object": "Sanari"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_002",
+      "triple": {
+        "subject": "Balava",
+        "predicate": "founded",
+        "object": "Lorina"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_003",
+      "triple": {
+        "subject": "Renava",
+        "predicate": "headquarteredIn",
+        "object": "Davuma"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_003",
+      "triple": {
+        "subject": "Balora",
+        "predicate": "locatedIn",
+        "object": "Fenari"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_003",
+      "triple": {
+        "subject": "Melina",
+        "predicate": "leads",
+        "object": "Kesari"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_003",
+      "triple": {
+        "subject": "Balina",
+        "predicate": "worksFor",
+        "object": "Lorina"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_004",
+      "triple": {
+        "subject": "Fenari",
+        "predicate": "locatedIn",
+        "object": "Zaruma"
+      },
+      "ontology_errors": [
+        "domain:locatedIn:Fenari:Country!=City",
+        "range:locatedIn:Zaruma:City!=Country"
+      ],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_004",
+      "triple": {
+        "subject": "Zarava",
+        "predicate": "founded",
+        "object": "Corora"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_004",
+      "triple": {
+        "subject": "Mirilo",
+        "predicate": "leads",
+        "object": "Rivora"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    },
+    {
+      "doc_id": "doc_004",
+      "triple": {
+        "subject": "Sanora",
+        "predicate": "worksFor",
+        "object": "Rivora"
+      },
+      "ontology_errors": [],
+      "grounding_errors": []
+    }
+  ],
+  "malformed_count": 0
+}

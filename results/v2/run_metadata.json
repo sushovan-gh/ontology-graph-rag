@@ -1,0 +1,23 @@
+{
+  "finished_utc": "2026-12-30T09:26:00.495070+00:00",
+  "hardware": "CPU-only",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "primary_model": "qwen2.5:7b-instruct",
+  "embedding_model": "nomic-embed-text",
+  "retrieval_unit": "sentence",
+  "graph_validation": "repaired",
+  "documents": 15,
+  "passages": 68,
+  "questions": {
+    "main": 24,
+    "heldout": 12
+  },
+  "dataset_fingerprint": "f6e9b9d5378dc8d2224b68d5f035c47697b381d61c8cf440caae796726fdaaec",
+  "embedding_index_s": 15.231659156968817,
+  "current_invocation_s": 3164.335732112988,
+  "cached_chat_calls": 50,
+  "failed_chat_calls": 0,
+  "chat_calls": 132,
+  "ablations": true
+}

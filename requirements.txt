@@ -1,0 +1,7 @@
+# Pinned dependencies for Python 3.13. Install only after approving downloads.
+rdflib==7.6.0
+pyparsing==3.3.4
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+ruff==0.17.8

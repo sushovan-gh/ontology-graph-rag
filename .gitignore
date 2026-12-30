@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+data/generated/
+results/artifacts/
+results/**/artifacts/embeddings.json
+results/**/artifacts/cache/
+# v2 reused the raw extractions saved in results/v1.
+results/v2/artifacts/qwen_schema.json
+results/v2/artifacts/qwen_prompt_subset.json
+results/v2/artifacts/llama_schema_subset.json
+results/logs/
+results/fresh/
+*.tmp
+*.log
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+scratch/

@@ -1,0 +1,1071 @@
+[
+  {
+    "extraction": {
+      "doc_id": "doc_001",
+      "entities": [
+        [
+          "Davina",
+          "Company"
+        ],
+        [
+          "Kesilo",
+          "City"
+        ],
+        [
+          "Riveto",
+          "Person"
+        ],
+        [
+          "Corora",
+          "Company"
+        ],
+        [
+          "Velari",
+          "Person"
+        ],
+        [
+          "Rivora",
+          "Company"
+        ],
+        [
+          "Corari",
+          "Product"
+        ],
+        [
+          "Renava",
+          "Company"
+        ],
+        [
+          "Zarina",
+          "Company"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Davina",
+          "predicate": "headquarteredIn",
+          "object": "Kesilo"
+        },
+        {
+          "subject": "Riveto",
+          "predicate": "worksFor",
+          "object": "Corora"
+        },
+        {
+          "subject": "Velari",
+          "predicate": "leads",
+          "object": "Zarina"
+        },
+        {
+          "subject": "Renava",
+          "predicate": "makes",
+          "object": "Corari"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Davina\", \"type\": \"Company\"},\n    {\"name\": \"Kesilo\", \"type\": \"City\"},\n    {\"name\": \"Riveto\", \"type\": \"Person\"},\n    {\"name\": \"Corora\", \"type\": \"Company\"},\n    {\"name\": \"Velari\", \"type\": \"Person\"},\n    {\"name\": \"Rivora\", \"type\": \"Company\"},\n    {\"name\": \"Corari\", \"type\": \"Product\"},\n    {\"name\": \"Renava\", \"type\": \"Company\"},\n    {\"name\": \"Zarina\", \"type\": \"Company\"}\n  ],\n  \"triples\": [\n    [\"Davina\", \"headquarteredIn\", \"Kesilo\"],\n    [\"Riveto\", \"worksFor\", \"Corora\"],\n    [\"Velari\", \"leads\", \"Zarina\"],\n    [\"Renava\", \"makes\", \"Corari\"]\n  ]\n}",
+      "latency_s": 224.79075753199868,
+      "prompt_tokens": 243,
+      "output_tokens": 204,
+      "done_reason": "stop",
+      "error": null,
+      "cached": true
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_002",
+      "entities": [
+        [
+          "Melora",
+          "Person"
+        ],
+        [
+          "Davina",
+          "Company"
+        ],
+        [
+          "Loreko",
+          "Product"
+        ],
+        [
+          "Toreko",
+          "Company"
+        ],
+        [
+          "Veleko",
+          "Person"
+        ],
+        [
+          "Sanari",
+          "City"
+        ],
+        [
+          "Lorina",
+          "Company"
+        ],
+        [
+          "Balava",
+          "Person"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Melora",
+          "predicate": "worksFor",
+          "object": "Davina"
+        },
+        {
+          "subject": "Toreko",
+          "predicate": "makes",
+          "object": "Loreko"
+        },
+        {
+          "subject": "Veleko",
+          "predicate": "headquarteredIn",
+          "object": "Sanari"
+        },
+        {
+          "subject": "Balava",
+          "predicate": "founded",
+          "object": "Lorina"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Melora\", \"type\": \"Person\"},\n    {\"name\": \"Davina\", \"type\": \"Company\"},\n    {\"name\": \"Loreko\", \"type\": \"Product\"},\n    {\"name\": \"Toreko\", \"type\": \"Company\"},\n    {\"name\": \"Veleko\", \"type\": \"Person\"},\n    {\"name\": \"Sanari\", \"type\": \"City\"},\n    {\"name\": \"Lorina\", \"type\": \"Company\"},\n    {\"name\": \"Balava\", \"type\": \"Person\"}\n  ],\n  \"triples\": [\n    [\"Melora\", \"worksFor\", \"Davina\"],\n    [\"Toreko\", \"makes\", \"Loreko\"],\n    [\"Veleko\", \"headquarteredIn\", \"Sanari\"],\n    [\"Balava\", \"founded\", \"Lorina\"]\n  ]\n}",
+      "latency_s": 208.83246583398432,
+      "prompt_tokens": 236,
+      "output_tokens": 192,
+      "done_reason": "stop",
+      "error": null,
+      "cached": true
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_003",
+      "entities": [
+        [
+          "Renava",
+          "Company"
+        ],
+        [
+          "Davuma",
+          "City"
+        ],
+        [
+          "Balora",
+          "City"
+        ],
+        [
+          "Fenari",
+          "Country"
+        ],
+        [
+          "Kesari",
+          "Company"
+        ],
+        [
+          "Melina",
+          "Person"
+        ],
+        [
+          "Lorina",
+          "Company"
+        ],
+        [
+          "Balina",
+          "Person"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Renava",
+          "predicate": "headquarteredIn",
+          "object": "Davuma"
+        },
+        {
+          "subject": "Balora",
+          "predicate": "locatedIn",
+          "object": "Fenari"
+        },
+        {
+          "subject": "Kesari",
+          "predicate": "leads",
+          "object": "Melina"
+        },
+        {
+          "subject": "Balina",
+          "predicate": "worksFor",
+          "object": "Lorina"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Renava\", \"type\": \"Company\"},\n    {\"name\": \"Davuma\", \"type\": \"City\"},\n    {\"name\": \"Balora\", \"type\": \"City\"},\n    {\"name\": \"Fenari\", \"type\": \"Country\"},\n    {\"name\": \"Kesari\", \"type\": \"Company\"},\n    {\"name\": \"Melina\", \"type\": \"Person\"},\n    {\"name\": \"Lorina\", \"type\": \"Company\"},\n    {\"name\": \"Balina\", \"type\": \"Person\"}\n  ],\n  \"triples\": [\n    [\"Renava\", \"headquarteredIn\", \"Davuma\"],\n    [\"Balora\", \"locatedIn\", \"Fenari\"],\n    [\"Kesari\", \"leads\", \"Melina\"],\n    [\"Balina\", \"worksFor\", \"Lorina\"]\n  ]\n}",
+      "latency_s": 161.7709205900319,
+      "prompt_tokens": 245,
+      "output_tokens": 190,
+      "done_reason": "stop",
+      "error": null,
+      "cached": true
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_004",
+      "entities": [
+        [
+          "Fenari",
+          "Country"
+        ],
+        [
+          "Zaruma",
+          "City"
+        ],
+        [
+          "Zarava",
+          "Person"
+        ],
+        [
+          "Corora",
+          "Company"
+        ],
+        [
+          "Mirilo",
+          "Person"
+        ],
+        [
+          "Rivora",
+          "Company"
+        ],
+        [
+          "Sanora",
+          "Person"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Zarava",
+          "predicate": "founded",
+          "object": "Corora"
+        },
+        {
+          "subject": "Mirilo",
+          "predicate": "leads",
+          "object": "Rivora"
+        },
+        {
+          "subject": "Sanora",
+          "predicate": "worksFor",
+          "object": "Rivora"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Fenari\",\"type\":\"Country\"},{\"name\":\"Zaruma\",\"type\":\"City\"},{\"name\":\"Zarava\",\"type\":\"Person\"},{\"name\":\"Corora\",\"type\":\"Company\"},{\"name\":\"Mirilo\",\"type\":\"Person\"},{\"name\":\"Rivora\",\"type\":\"Company\"},{\"name\":\"Sanora\",\"type\":\"Person\"}],\"triples\":[[\"Zarava\",\"founded\",\"Corora\"],[\"Mirilo\",\"leads\",\"Rivora\"],[\"Sanora\",\"worksFor\",\"Rivora\"]]}",
+      "latency_s": 101.00443276099395,
+      "prompt_tokens": 234,
+      "output_tokens": 106,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_005",
+      "entities": [
+        [
+          "Meleko",
+          "Person"
+        ],
+        [
+          "Taleko",
+          "Company"
+        ],
+        [
+          "Corava",
+          "Company"
+        ],
+        [
+          "Baluma",
+          "Product"
+        ],
+        [
+          "Veluma",
+          "Person"
+        ],
+        [
+          "Veleko",
+          "Company"
+        ],
+        [
+          "Zarina",
+          "Company"
+        ],
+        [
+          "Renari",
+          "City"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Meleko",
+          "predicate": "worksFor",
+          "object": "Taleko"
+        },
+        {
+          "subject": "Corava",
+          "predicate": "makes",
+          "object": "Baluma"
+        },
+        {
+          "subject": "Veleko",
+          "predicate": "worksFor",
+          "object": "Veluma"
+        },
+        {
+          "subject": "Zarina",
+          "predicate": "headquarteredIn",
+          "object": "Renari"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Meleko\", \"type\": \"Person\"},\n    {\"name\": \"Taleko\", \"type\": \"Company\"},\n    {\"name\": \"Corava\", \"type\": \"Company\"},\n    {\"name\": \"Baluma\", \"type\": \"Product\"},\n    {\"name\": \"Veluma\", \"type\": \"Person\"},\n    {\"name\": \"Veleko\", \"type\": \"Company\"},\n    {\"name\": \"Zarina\", \"type\": \"Company\"},\n    {\"name\": \"Renari\", \"type\": \"City\"}\n  ],\n  \"triples\": [\n    [\"Meleko\", \"worksFor\", \"Taleko\"],\n    [\"Corava\", \"makes\", \"Baluma\"],\n    [\"Veleko\", \"worksFor\", \"Veluma\"],\n    [\"Zarina\", \"headquarteredIn\", \"Renari\"]\n  ]\n}",
+      "latency_s": 191.38672085100552,
+      "prompt_tokens": 245,
+      "output_tokens": 190,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_006",
+      "entities": [
+        [
+          "Toreko",
+          "Company"
+        ],
+        [
+          "Talina",
+          "Person"
+        ],
+        [
+          "Renari",
+          "City"
+        ],
+        [
+          "Selina",
+          "Country"
+        ],
+        [
+          "Fenora",
+          "Person"
+        ],
+        [
+          "Davina",
+          "Company"
+        ],
+        [
+          "Corilo",
+          "Company"
+        ],
+        [
+          "Keseko",
+          "Product"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Toreko",
+          "predicate": "worksFor",
+          "object": "Talina"
+        },
+        {
+          "subject": "Renari",
+          "predicate": "locatedIn",
+          "object": "Selina"
+        },
+        {
+          "subject": "Fenora",
+          "predicate": "leads",
+          "object": "Davina"
+        },
+        {
+          "subject": "Corilo",
+          "predicate": "makes",
+          "object": "Keseko"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Toreko\", \"type\": \"Company\"},\n    {\"name\": \"Talina\", \"type\": \"Person\"},\n    {\"name\": \"Renari\", \"type\": \"City\"},\n    {\"name\": \"Selina\", \"type\": \"Country\"},\n    {\"name\": \"Fenora\", \"type\": \"Person\"},\n    {\"name\": \"Davina\", \"type\": \"Company\"},\n    {\"name\": \"Corilo\", \"type\": \"Company\"},\n    {\"name\": \"Keseko\", \"type\": \"Product\"}\n  ],\n  \"triples\": [\n    [\"Toreko\", \"worksFor\", \"Talina\"],\n    [\"Renari\", \"locatedIn\", \"Selina\"],\n    [\"Fenora\", \"leads\", \"Davina\"],\n    [\"Corilo\", \"makes\", \"Keseko\"]\n  ]\n}",
+      "latency_s": 197.9621707740007,
+      "prompt_tokens": 233,
+      "output_tokens": 190,
+      "done_reason": "stop",
+      "error": null,
+      "cached": true
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_007",
+      "entities": [
+        [
+          "Reneto",
+          "Product"
+        ],
+        [
+          "Lorina",
+          "Company"
+        ],
+        [
+          "Renari",
+          "City"
+        ],
+        [
+          "Rivora",
+          "Company"
+        ],
+        [
+          "Pelora",
+          "Person"
+        ],
+        [
+          "Corora",
+          "Company"
+        ],
+        [
+          "Selina",
+          "Country"
+        ],
+        [
+          "Davuma",
+          "City"
+        ],
+        [
+          "Rivari",
+          "Country"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Lorina",
+          "predicate": "makes",
+          "object": "Reneto"
+        },
+        {
+          "subject": "Renari",
+          "predicate": "headquarteredIn",
+          "object": "Rivora"
+        },
+        {
+          "subject": "Pelora",
+          "predicate": "leads",
+          "object": "Corora"
+        },
+        {
+          "subject": "Davuma",
+          "predicate": "locatedIn",
+          "object": "Selina"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Reneto\",\"type\":\"Product\"},{\"name\":\"Lorina\",\"type\":\"Company\"},{\"name\":\"Renari\",\"type\":\"City\"},{\"name\":\"Rivora\",\"type\":\"Company\"},{\"name\":\"Pelora\",\"type\":\"Person\"},{\"name\":\"Corora\",\"type\":\"Company\"},{\"name\":\"Selina\",\"type\":\"Country\"},{\"name\":\"Davuma\",\"type\":\"City\"},{\"name\":\"Rivari\",\"type\":\"Country\"}],\"triples\":[[\"Lorina\",\"makes\",\"Reneto\"],[\"Renari\",\"headquarteredIn\",\"Rivora\"],[\"Pelora\",\"leads\",\"Corora\"],[\"Davuma\",\"locatedIn\",\"Selina\"]]}",
+      "latency_s": 126.83636451902566,
+      "prompt_tokens": 246,
+      "output_tokens": 133,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_008",
+      "entities": [
+        [
+          "Peluma",
+          "Person"
+        ],
+        [
+          "Talora",
+          "Person"
+        ],
+        [
+          "Davari",
+          "Product"
+        ],
+        [
+          "Veleko",
+          "Company"
+        ],
+        [
+          "Zaruma",
+          "City"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Peluma",
+          "predicate": "worksFor",
+          "object": "Renava"
+        },
+        {
+          "subject": "Talora",
+          "predicate": "leads",
+          "object": "Lorina"
+        },
+        {
+          "subject": "Veleko",
+          "predicate": "makes",
+          "object": "Davari"
+        },
+        {
+          "subject": "Kesari",
+          "predicate": "headquarteredIn",
+          "object": "Zaruma"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Peluma\", \"type\": \"Person\"},\n    {\"name\": \"Talora\", \"type\": \"Person\"},\n    {\"name\": \"Davari\", \"type\": \"Product\"},\n    {\"name\": \"Veleko\", \"type\": \"Company\"},\n    {\"name\": \"Zaruma\", \"type\": \"City\"}\n  ],\n  \"triples\": [\n    [\"Peluma\", \"worksFor\", \"Renava\"],\n    [\"Talora\", \"leads\", \"Lorina\"],\n    [\"Veleko\", \"makes\", \"Davari\"],\n    [\"Kesari\", \"headquarteredIn\", \"Zaruma\"]\n  ]\n}",
+      "latency_s": 243.32423647702672,
+      "prompt_tokens": 239,
+      "output_tokens": 149,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_009",
+      "entities": [
+        [
+          "Meluma",
+          "Person"
+        ],
+        [
+          "Toreko",
+          "Company"
+        ],
+        [
+          "Kesari",
+          "Company"
+        ],
+        [
+          "Mirava",
+          "Person"
+        ],
+        [
+          "Pelilo",
+          "Person"
+        ],
+        [
+          "Taleko",
+          "Company"
+        ],
+        [
+          "Corora",
+          "Company"
+        ],
+        [
+          "Torilo",
+          "Product"
+        ],
+        [
+          "Corava",
+          "Company"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Meluma",
+          "predicate": "leads",
+          "object": "Corava"
+        },
+        {
+          "subject": "Pelilo",
+          "predicate": "founded",
+          "object": "Taleko"
+        },
+        {
+          "subject": "Corora",
+          "predicate": "makes",
+          "object": "Torilo"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Meluma\",\"type\":\"Person\"},{\"name\":\"Toreko\",\"type\":\"Company\"},{\"name\":\"Kesari\",\"type\":\"Company\"},{\"name\":\"Mirava\",\"type\":\"Person\"},{\"name\":\"Pelilo\",\"type\":\"Person\"},{\"name\":\"Taleko\",\"type\":\"Company\"},{\"name\":\"Corora\",\"type\":\"Company\"},{\"name\":\"Torilo\",\"type\":\"Product\"},{\"name\":\"Corava\",\"type\":\"Company\"}],\"triples\":[[\"Meluma\",\"leads\",\"Corava\"],[\"Pelilo\",\"founded\",\"Taleko\"],[\"Corora\",\"makes\",\"Torilo\"]]}",
+      "latency_s": 122.81629059597617,
+      "prompt_tokens": 237,
+      "output_tokens": 120,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_010",
+      "entities": [
+        [
+          "Kesilo",
+          "City"
+        ],
+        [
+          "Corora",
+          "Company"
+        ],
+        [
+          "Corilo",
+          "Company"
+        ],
+        [
+          "Torora",
+          "Person"
+        ],
+        [
+          "Taleko",
+          "Company"
+        ],
+        [
+          "Pelina",
+          "Person"
+        ],
+        [
+          "Seleko",
+          "Person"
+        ],
+        [
+          "Corava",
+          "Company"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Corora",
+          "predicate": "headquarteredIn",
+          "object": "Kesilo"
+        },
+        {
+          "subject": "Corilo",
+          "predicate": "founded",
+          "object": "Corilo"
+        },
+        {
+          "subject": "Torora",
+          "predicate": "founded",
+          "object": "Corilo"
+        },
+        {
+          "subject": "Taleko",
+          "predicate": "leads",
+          "object": "Pelina"
+        },
+        {
+          "subject": "Corava",
+          "predicate": "founded",
+          "object": "Seleko"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Kesilo\",\"type\":\"City\"},{\"name\":\"Corora\",\"type\":\"Company\"},{\"name\":\"Corilo\",\"type\":\"Company\"},{\"name\":\"Torora\",\"type\":\"Person\"},{\"name\":\"Taleko\",\"type\":\"Company\"},{\"name\":\"Pelina\",\"type\":\"Person\"},{\"name\":\"Seleko\",\"type\":\"Person\"},{\"name\":\"Corava\",\"type\":\"Company\"}],\"triples\":[[\"Corora\",\"headquarteredIn\",\"Kesilo\"],[\"Corilo\",\"founded\",\"Corilo\"],[\"Torora\",\"founded\",\"Corilo\"],[\"Taleko\",\"leads\",\"Pelina\"],[\"Corava\",\"founded\",\"Seleko\"]]}",
+      "latency_s": 148.709890387021,
+      "prompt_tokens": 237,
+      "output_tokens": 131,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_011",
+      "entities": [
+        [
+          "Renora",
+          "Product"
+        ],
+        [
+          "Taleko",
+          "Company"
+        ],
+        [
+          "Toreko",
+          "Company"
+        ],
+        [
+          "Renari",
+          "City"
+        ],
+        [
+          "Sanari",
+          "City"
+        ],
+        [
+          "Rivari",
+          "Country"
+        ],
+        [
+          "Melilo",
+          "Person"
+        ],
+        [
+          "Renava",
+          "Company"
+        ],
+        [
+          "Balora",
+          "City"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Taleko",
+          "predicate": "makes",
+          "object": "Renora"
+        },
+        {
+          "subject": "Renava",
+          "predicate": "leads",
+          "object": "Melilo"
+        },
+        {
+          "subject": "Toreko",
+          "predicate": "headquarteredIn",
+          "object": "Balora"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Renora\",\"type\":\"Product\"},{\"name\":\"Taleko\",\"type\":\"Company\"},{\"name\":\"Toreko\",\"type\":\"Company\"},{\"name\":\"Renari\",\"type\":\"City\"},{\"name\":\"Sanari\",\"type\":\"City\"},{\"name\":\"Rivari\",\"type\":\"Country\"},{\"name\":\"Melilo\",\"type\":\"Person\"},{\"name\":\"Renava\",\"type\":\"Company\"},{\"name\":\"Balora\",\"type\":\"City\"}],\"triples\":[[\"Taleko\",\"makes\",\"Renora\"],[\"Renava\",\"leads\", \"Melilo\"],[\"Toreko\",\"headquarteredIn\", \"Balora\"]]}",
+      "latency_s": 124.34410052798921,
+      "prompt_tokens": 252,
+      "output_tokens": 124,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_012",
+      "entities": [
+        [
+          "Zarina",
+          "Person"
+        ],
+        [
+          "Riveko",
+          "Person"
+        ],
+        [
+          "Kesora",
+          "Product"
+        ],
+        [
+          "Rivora",
+          "Company"
+        ],
+        [
+          "Davuma",
+          "City"
+        ],
+        [
+          "Corava",
+          "Company"
+        ],
+        [
+          "Corilo",
+          "Company"
+        ],
+        [
+          "Pelava",
+          "Person"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Zarina",
+          "predicate": "worksFor",
+          "object": "Riveko"
+        },
+        {
+          "subject": "Rivora",
+          "predicate": "makes",
+          "object": "Kesora"
+        },
+        {
+          "subject": "Corava",
+          "predicate": "headquarteredIn",
+          "object": "Davuma"
+        },
+        {
+          "subject": "Pelava",
+          "predicate": "leads",
+          "object": "Corilo"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Zarina\", \"type\": \"Person\"},\n    {\"name\": \"Riveko\", \"type\": \"Person\"},\n    {\"name\": \"Kesora\", \"type\": \"Product\"},\n    {\"name\": \"Rivora\", \"type\": \"Company\"},\n    {\"name\": \"Davuma\", \"type\": \"City\"},\n    {\"name\": \"Corava\", \"type\": \"Company\"},\n    {\"name\": \"Corilo\", \"type\": \"Company\"},\n    {\"name\": \"Pelava\", \"type\": \"Person\"}\n  ],\n  \"triples\": [\n    [\"Zarina\", \"worksFor\", \"Riveko\"],\n    [\"Rivora\", \"makes\", \"Kesora\"],\n    [\"Corava\", \"headquarteredIn\", \"Davuma\"],\n    [\"Pelava\", \"leads\", \"Corilo\"]\n  ]\n}",
+      "latency_s": 193.72876040596748,
+      "prompt_tokens": 238,
+      "output_tokens": 191,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_013",
+      "entities": [
+        [
+          "Rivuma",
+          "Person"
+        ],
+        [
+          "Veleko",
+          "Company"
+        ],
+        [
+          "Lorina",
+          "Company"
+        ],
+        [
+          "Zaruma",
+          "City"
+        ],
+        [
+          "Zarina",
+          "Company"
+        ],
+        [
+          "Mirina",
+          "Product"
+        ],
+        [
+          "Sanari",
+          "City"
+        ],
+        [
+          "Taleko",
+          "Company"
+        ],
+        [
+          "Balora",
+          "City"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Rivuma",
+          "predicate": "leads",
+          "object": "Veleko"
+        },
+        {
+          "subject": "Lorina",
+          "predicate": "headquarteredIn",
+          "object": "Zaruma"
+        },
+        {
+          "subject": "Mirina",
+          "predicate": "makes",
+          "object": "Zarina"
+        },
+        {
+          "subject": "Taleko",
+          "predicate": "headquarteredIn",
+          "object": "Balora"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\"entities\":[{\"name\":\"Rivuma\",\"type\":\"Person\"},{\"name\":\"Veleko\",\"type\":\"Company\"},{\"name\":\"Lorina\",\"type\":\"Company\"},{\"name\":\"Zaruma\",\"type\":\"City\"},{\"name\":\"Zarina\",\"type\":\"Company\"},{\"name\":\"Mirina\",\"type\":\"Product\"},{\"name\":\"Sanari\",\"type\":\"City\"},{\"name\":\"Taleko\",\"type\":\"Company\"},{\"name\":\"Balora\",\"type\":\"City\"}],\"triples\":[[\"Rivuma\",\"leads\",\"Veleko\"],[\"Lorina\",\"headquarteredIn\",\"Zaruma\"],[\"Mirina\",\"makes\",\"Zarina\"],[\"Taleko\",\"headquarteredIn\",\"Balora\"]]}",
+      "latency_s": 121.70866010995815,
+      "prompt_tokens": 253,
+      "output_tokens": 139,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_014",
+      "entities": [
+        [
+          "Lorilo",
+          "Person"
+        ],
+        [
+          "Rivora",
+          "Company"
+        ],
+        [
+          "Baleko",
+          "Person"
+        ],
+        [
+          "Corava",
+          "Company"
+        ],
+        [
+          "Davina",
+          "Company"
+        ],
+        [
+          "Norilo",
+          "Product"
+        ],
+        [
+          "Corilo",
+          "Company"
+        ],
+        [
+          "Sanari",
+          "City"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Lorilo",
+          "predicate": "founded",
+          "object": "Rivora"
+        },
+        {
+          "subject": "Corava",
+          "predicate": "worksFor",
+          "object": "Baleko"
+        },
+        {
+          "subject": "Davina",
+          "predicate": "makes",
+          "object": "Norilo"
+        },
+        {
+          "subject": "Corilo",
+          "predicate": "headquarteredIn",
+          "object": "Sanari"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Lorilo\", \"type\": \"Person\"},\n    {\"name\": \"Rivora\", \"type\": \"Company\"},\n    {\"name\": \"Baleko\", \"type\": \"Person\"},\n    {\"name\": \"Corava\", \"type\": \"Company\"},\n    {\"name\": \"Davina\", \"type\": \"Company\"},\n    {\"name\": \"Norilo\", \"type\": \"Product\"},\n    {\"name\": \"Corilo\", \"type\": \"Company\"},\n    {\"name\": \"Sanari\", \"type\": \"City\"}\n  ],\n  \"triples\": [\n    [\"Lorilo\", \"founded\", \"Rivora\"],\n    [\"Corava\", \"worksFor\", \"Baleko\"],\n    [\"Davina\", \"makes\", \"Norilo\"],\n    [\"Corilo\", \"headquarteredIn\", \"Sanari\"]\n  ]\n}",
+      "latency_s": 187.08174137200695,
+      "prompt_tokens": 237,
+      "output_tokens": 190,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  },
+  {
+    "extraction": {
+      "doc_id": "doc_015",
+      "entities": [
+        [
+          "Taleto",
+          "Product"
+        ],
+        [
+          "Kesari",
+          "Company"
+        ],
+        [
+          "Selora",
+          "Person"
+        ],
+        [
+          "Toreko",
+          "Company"
+        ],
+        [
+          "Corilo",
+          "Company"
+        ],
+        [
+          "Kesilo",
+          "City"
+        ],
+        [
+          "Rivari",
+          "Country"
+        ],
+        [
+          "Velina",
+          "Person"
+        ]
+      ],
+      "triples": [
+        {
+          "subject": "Kesari",
+          "predicate": "makes",
+          "object": "Taleto"
+        },
+        {
+          "subject": "Selora",
+          "predicate": "leads",
+          "object": "Toreko"
+        },
+        {
+          "subject": "Velina",
+          "predicate": "worksFor",
+          "object": "Corilo"
+        }
+      ],
+      "malformed": [],
+      "parse_ok": true
+    },
+    "response": {
+      "content": "{\n  \"entities\": [\n    {\"name\": \"Taleto\", \"type\": \"Product\"},\n    {\"name\": \"Kesari\", \"type\": \"Company\"},\n    {\"name\": \"Selora\", \"type\": \"Person\"},\n    {\"name\": \"Toreko\", \"type\": \"Company\"},\n    {\"name\": \"Corilo\", \"type\": \"Company\"},\n    {\"name\": \"Kesilo\", \"type\": \"City\"},\n    {\"name\": \"Rivari\", \"type\": \"Country\"},\n    {\"name\": \"Velina\", \"type\": \"Person\"}\n  ],\n  \"triples\": [\n    [\"Kesari\", \"makes\", \"Taleto\"],\n    [\"Selora\", \"leads\", \"Toreko\"],\n    [\"Velina\", \"worksFor\", \"Corilo\"]\n  ]\n}",
+      "latency_s": 269.4947395469644,
+      "prompt_tokens": 243,
+      "output_tokens": 175,
+      "done_reason": "stop",
+      "error": null,
+      "cached": false
+    }
+  }
+]

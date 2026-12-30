@@ -1,0 +1,51 @@
+@prefix ex: <https://example.org/ontology-graph-rag#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/ontology-graph-rag> a owl:Ontology .
+
+ex:Entity a owl:Class ;
+    rdfs:comment "Any named thing in the knowledge graph." .
+ex:Person a owl:Class ;
+    rdfs:subClassOf ex:Entity ;
+    rdfs:comment "A human being." .
+ex:Company a owl:Class ;
+    rdfs:subClassOf ex:Entity ;
+    rdfs:comment "A business organization." .
+ex:Product a owl:Class ;
+    rdfs:subClassOf ex:Entity ;
+    rdfs:comment "An item manufactured by a company." .
+ex:Location a owl:Class ;
+    rdfs:subClassOf ex:Entity ;
+    rdfs:comment "A geographic place." .
+ex:City a owl:Class ;
+    rdfs:subClassOf ex:Location ;
+    rdfs:comment "A city in a country." .
+ex:Country a owl:Class ;
+    rdfs:subClassOf ex:Location ;
+    rdfs:comment "A country containing cities." .
+
+ex:worksFor a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Company ;
+    rdfs:comment "The person currently works for the company." .
+ex:leads a owl:ObjectProperty, owl:InverseFunctionalProperty ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Company ;
+    rdfs:comment "The person leads the company." .
+ex:founded a owl:ObjectProperty, owl:InverseFunctionalProperty ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Company ;
+    rdfs:comment "The person founded the company." .
+ex:makes a owl:ObjectProperty, owl:InverseFunctionalProperty ;
+    rdfs:domain ex:Company ;
+    rdfs:range ex:Product ;
+    rdfs:comment "The company manufactures the product." .
+ex:headquarteredIn a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ex:Company ;
+    rdfs:range ex:City ;
+    rdfs:comment "The company's headquarters is in the city." .
+ex:locatedIn a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ex:City ;
+    rdfs:range ex:Country ;
+    rdfs:comment "The city is in the country." .

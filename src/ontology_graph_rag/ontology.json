@@ -1,0 +1,71 @@
+{
+  "namespace": "https://example.org/ontology-graph-rag#",
+  "description": "Typed knowledge about a fictional business ecosystem.",
+  "classes": {
+    "Entity": {
+      "description": "Any named thing in the knowledge graph."
+    },
+    "Person": {
+      "parent": "Entity",
+      "description": "A human being."
+    },
+    "Company": {
+      "parent": "Entity",
+      "description": "A business organization."
+    },
+    "Product": {
+      "parent": "Entity",
+      "description": "An item manufactured by a company."
+    },
+    "Location": {
+      "parent": "Entity",
+      "description": "A geographic place."
+    },
+    "City": {
+      "parent": "Location",
+      "description": "A city in a country."
+    },
+    "Country": {
+      "parent": "Location",
+      "description": "A country containing cities."
+    }
+  },
+  "relations": {
+    "worksFor": {
+      "domain": "Person",
+      "range": "Company",
+      "description": "The person currently works for the company.",
+      "functional": true
+    },
+    "leads": {
+      "domain": "Person",
+      "range": "Company",
+      "description": "The person leads the company.",
+      "inverse_functional": true
+    },
+    "founded": {
+      "domain": "Person",
+      "range": "Company",
+      "description": "The person founded the company.",
+      "inverse_functional": true
+    },
+    "makes": {
+      "domain": "Company",
+      "range": "Product",
+      "description": "The company manufactures the product.",
+      "inverse_functional": true
+    },
+    "headquarteredIn": {
+      "domain": "Company",
+      "range": "City",
+      "description": "The company's headquarters is in the city.",
+      "functional": true
+    },
+    "locatedIn": {
+      "domain": "City",
+      "range": "Country",
+      "description": "The city is in the country.",
+      "functional": true
+    }
+  }
+}

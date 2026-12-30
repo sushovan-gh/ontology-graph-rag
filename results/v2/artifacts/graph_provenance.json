@@ -1,0 +1,450 @@
+[
+  {
+    "subject": "Balava",
+    "predicate": "founded",
+    "object": "Lorina",
+    "doc_ids": [
+      "doc_002"
+    ]
+  },
+  {
+    "subject": "Baleko",
+    "predicate": "worksFor",
+    "object": "Corava",
+    "doc_ids": [
+      "doc_014"
+    ]
+  },
+  {
+    "subject": "Balina",
+    "predicate": "worksFor",
+    "object": "Lorina",
+    "doc_ids": [
+      "doc_003"
+    ]
+  },
+  {
+    "subject": "Balora",
+    "predicate": "locatedIn",
+    "object": "Fenari",
+    "doc_ids": [
+      "doc_003"
+    ]
+  },
+  {
+    "subject": "Corava",
+    "predicate": "headquarteredIn",
+    "object": "Davuma",
+    "doc_ids": [
+      "doc_012"
+    ]
+  },
+  {
+    "subject": "Corava",
+    "predicate": "makes",
+    "object": "Baluma",
+    "doc_ids": [
+      "doc_005"
+    ]
+  },
+  {
+    "subject": "Corilo",
+    "predicate": "headquarteredIn",
+    "object": "Sanari",
+    "doc_ids": [
+      "doc_014"
+    ]
+  },
+  {
+    "subject": "Corilo",
+    "predicate": "makes",
+    "object": "Keseko",
+    "doc_ids": [
+      "doc_006"
+    ]
+  },
+  {
+    "subject": "Corora",
+    "predicate": "headquarteredIn",
+    "object": "Kesilo",
+    "doc_ids": [
+      "doc_010"
+    ]
+  },
+  {
+    "subject": "Corora",
+    "predicate": "makes",
+    "object": "Torilo",
+    "doc_ids": [
+      "doc_009"
+    ]
+  },
+  {
+    "subject": "Davina",
+    "predicate": "headquarteredIn",
+    "object": "Kesilo",
+    "doc_ids": [
+      "doc_001"
+    ]
+  },
+  {
+    "subject": "Davina",
+    "predicate": "makes",
+    "object": "Norilo",
+    "doc_ids": [
+      "doc_014"
+    ]
+  },
+  {
+    "subject": "Davuma",
+    "predicate": "locatedIn",
+    "object": "Selina",
+    "doc_ids": [
+      "doc_007"
+    ]
+  },
+  {
+    "subject": "Fenora",
+    "predicate": "leads",
+    "object": "Davina",
+    "doc_ids": [
+      "doc_006"
+    ]
+  },
+  {
+    "subject": "Kesari",
+    "predicate": "headquarteredIn",
+    "object": "Zaruma",
+    "doc_ids": [
+      "doc_008"
+    ]
+  },
+  {
+    "subject": "Kesari",
+    "predicate": "makes",
+    "object": "Taleto",
+    "doc_ids": [
+      "doc_015"
+    ]
+  },
+  {
+    "subject": "Lorilo",
+    "predicate": "founded",
+    "object": "Rivora",
+    "doc_ids": [
+      "doc_014"
+    ]
+  },
+  {
+    "subject": "Lorina",
+    "predicate": "headquarteredIn",
+    "object": "Zaruma",
+    "doc_ids": [
+      "doc_013"
+    ]
+  },
+  {
+    "subject": "Lorina",
+    "predicate": "makes",
+    "object": "Reneto",
+    "doc_ids": [
+      "doc_007"
+    ]
+  },
+  {
+    "subject": "Meleko",
+    "predicate": "worksFor",
+    "object": "Taleko",
+    "doc_ids": [
+      "doc_005"
+    ]
+  },
+  {
+    "subject": "Melilo",
+    "predicate": "leads",
+    "object": "Renava",
+    "doc_ids": [
+      "doc_011"
+    ]
+  },
+  {
+    "subject": "Melina",
+    "predicate": "leads",
+    "object": "Kesari",
+    "doc_ids": [
+      "doc_003"
+    ]
+  },
+  {
+    "subject": "Melora",
+    "predicate": "worksFor",
+    "object": "Davina",
+    "doc_ids": [
+      "doc_002"
+    ]
+  },
+  {
+    "subject": "Meluma",
+    "predicate": "leads",
+    "object": "Corava",
+    "doc_ids": [
+      "doc_009"
+    ]
+  },
+  {
+    "subject": "Mirilo",
+    "predicate": "leads",
+    "object": "Rivora",
+    "doc_ids": [
+      "doc_004"
+    ]
+  },
+  {
+    "subject": "Pelava",
+    "predicate": "leads",
+    "object": "Corilo",
+    "doc_ids": [
+      "doc_012"
+    ]
+  },
+  {
+    "subject": "Pelilo",
+    "predicate": "founded",
+    "object": "Taleko",
+    "doc_ids": [
+      "doc_009"
+    ]
+  },
+  {
+    "subject": "Pelina",
+    "predicate": "leads",
+    "object": "Taleko",
+    "doc_ids": [
+      "doc_010"
+    ]
+  },
+  {
+    "subject": "Pelora",
+    "predicate": "leads",
+    "object": "Corora",
+    "doc_ids": [
+      "doc_007"
+    ]
+  },
+  {
+    "subject": "Peluma",
+    "predicate": "worksFor",
+    "object": "Renava",
+    "doc_ids": [
+      "doc_008"
+    ]
+  },
+  {
+    "subject": "Renari",
+    "predicate": "locatedIn",
+    "object": "Selina",
+    "doc_ids": [
+      "doc_006"
+    ]
+  },
+  {
+    "subject": "Renava",
+    "predicate": "headquarteredIn",
+    "object": "Davuma",
+    "doc_ids": [
+      "doc_003"
+    ]
+  },
+  {
+    "subject": "Renava",
+    "predicate": "makes",
+    "object": "Corari",
+    "doc_ids": [
+      "doc_001"
+    ]
+  },
+  {
+    "subject": "Riveko",
+    "predicate": "worksFor",
+    "object": "Zarina",
+    "doc_ids": [
+      "doc_012"
+    ]
+  },
+  {
+    "subject": "Riveto",
+    "predicate": "worksFor",
+    "object": "Corora",
+    "doc_ids": [
+      "doc_001"
+    ]
+  },
+  {
+    "subject": "Rivora",
+    "predicate": "headquarteredIn",
+    "object": "Renari",
+    "doc_ids": [
+      "doc_007"
+    ]
+  },
+  {
+    "subject": "Rivora",
+    "predicate": "makes",
+    "object": "Kesora",
+    "doc_ids": [
+      "doc_012"
+    ]
+  },
+  {
+    "subject": "Rivuma",
+    "predicate": "leads",
+    "object": "Veleko",
+    "doc_ids": [
+      "doc_013"
+    ]
+  },
+  {
+    "subject": "Sanora",
+    "predicate": "worksFor",
+    "object": "Rivora",
+    "doc_ids": [
+      "doc_004"
+    ]
+  },
+  {
+    "subject": "Seleko",
+    "predicate": "founded",
+    "object": "Corava",
+    "doc_ids": [
+      "doc_010"
+    ]
+  },
+  {
+    "subject": "Selora",
+    "predicate": "leads",
+    "object": "Toreko",
+    "doc_ids": [
+      "doc_015"
+    ]
+  },
+  {
+    "subject": "Taleko",
+    "predicate": "headquarteredIn",
+    "object": "Balora",
+    "doc_ids": [
+      "doc_013"
+    ]
+  },
+  {
+    "subject": "Taleko",
+    "predicate": "makes",
+    "object": "Renora",
+    "doc_ids": [
+      "doc_011"
+    ]
+  },
+  {
+    "subject": "Talina",
+    "predicate": "worksFor",
+    "object": "Toreko",
+    "doc_ids": [
+      "doc_006"
+    ]
+  },
+  {
+    "subject": "Talora",
+    "predicate": "leads",
+    "object": "Lorina",
+    "doc_ids": [
+      "doc_008"
+    ]
+  },
+  {
+    "subject": "Toreko",
+    "predicate": "headquarteredIn",
+    "object": "Balora",
+    "doc_ids": [
+      "doc_011"
+    ]
+  },
+  {
+    "subject": "Toreko",
+    "predicate": "makes",
+    "object": "Loreko",
+    "doc_ids": [
+      "doc_002"
+    ]
+  },
+  {
+    "subject": "Torora",
+    "predicate": "founded",
+    "object": "Corilo",
+    "doc_ids": [
+      "doc_010"
+    ]
+  },
+  {
+    "subject": "Velari",
+    "predicate": "leads",
+    "object": "Zarina",
+    "doc_ids": [
+      "doc_001"
+    ]
+  },
+  {
+    "subject": "Veleko",
+    "predicate": "headquarteredIn",
+    "object": "Sanari",
+    "doc_ids": [
+      "doc_002"
+    ]
+  },
+  {
+    "subject": "Veleko",
+    "predicate": "makes",
+    "object": "Davari",
+    "doc_ids": [
+      "doc_008"
+    ]
+  },
+  {
+    "subject": "Velina",
+    "predicate": "worksFor",
+    "object": "Corilo",
+    "doc_ids": [
+      "doc_015"
+    ]
+  },
+  {
+    "subject": "Veluma",
+    "predicate": "worksFor",
+    "object": "Veleko",
+    "doc_ids": [
+      "doc_005"
+    ]
+  },
+  {
+    "subject": "Zarava",
+    "predicate": "founded",
+    "object": "Corora",
+    "doc_ids": [
+      "doc_004"
+    ]
+  },
+  {
+    "subject": "Zarina",
+    "predicate": "headquarteredIn",
+    "object": "Renari",
+    "doc_ids": [
+      "doc_005"
+    ]
+  },
+  {
+    "subject": "Zarina",
+    "predicate": "makes",
+    "object": "Mirina",
+    "doc_ids": [
+      "doc_013"
+    ]
+  }
+]

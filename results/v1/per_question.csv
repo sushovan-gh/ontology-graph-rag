@@ -1,0 +1,323 @@
+question_id,pipeline,question,answerable,hops,gold_answer,answer,correct,refused,hallucinated,error,latency_s,output_tokens,gold_evidence_doc_ids,evidence_doc_ids,error_message,context
+q_001,vector,Who leads Kesari?,True,1,Melina,I don't know,False,True,False,False,108.05519483296666,5,"[""doc_003""]","[""doc_009"", ""doc_008"", ""doc_015"", ""doc_012"", ""doc_006""]",,"Documents:
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_006] Toreko employs a person named Talina. Renari is a city in the country of Selina. Fenora leads the company Davina. Corilo manufactures the product Keseko."
+q_001,graph,Who leads Kesari?,True,1,Melina,I don't know,False,True,False,False,17.741103812935762,0,"[""doc_003""]",[],,
+q_001,hybrid,Who leads Kesari?,True,1,Melina,I don't know,False,True,False,False,25.68192461290164,5,"[""doc_003""]","[""doc_009"", ""doc_008"", ""doc_015""]",,"Documents:
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo."
+q_002,vector,In which country does Rivora have its headquarters?,True,2,Selina,Rivari,False,False,False,False,8.862370573042426,4,"[""doc_007"", ""doc_006""]","[""doc_001"", ""doc_007"", ""doc_003"", ""doc_004"", ""doc_012""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo."
+q_002,graph,In which country does Rivora have its headquarters?,True,2,Selina,I don't know,False,True,False,False,14.32054797001183,0,"[""doc_007"", ""doc_006""]",[],,
+q_002,hybrid,In which country does Rivora have its headquarters?,True,2,Selina,Selina,True,False,False,False,17.68049370503286,3,"[""doc_007"", ""doc_006""]","[""doc_001"", ""doc_007"", ""doc_003""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina."
+q_003,vector,In which country is the company that makes Keseko headquartered?,True,3,Rivari,I don't know,False,True,False,False,7.756914841011167,5,"[""doc_006"", ""doc_014"", ""doc_011""]","[""doc_006"", ""doc_010"", ""doc_002"", ""doc_005"", ""doc_008""]",,"Documents:
+[doc_006] Toreko employs a person named Talina. Renari is a city in the country of Selina. Fenora leads the company Davina. Corilo manufactures the product Keseko.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma."
+q_003,graph,In which country is the company that makes Keseko headquartered?,True,3,Rivari,I don't know,False,True,False,False,23.219212498981506,0,"[""doc_006"", ""doc_014"", ""doc_011""]",[],,
+q_003,hybrid,In which country is the company that makes Keseko headquartered?,True,3,Rivari,I don't know,False,True,False,False,32.57827797695063,5,"[""doc_006"", ""doc_014"", ""doc_011""]","[""doc_014"", ""doc_006"", ""doc_010"", ""doc_002""]",,"Graph facts:
+Corilo | headquarteredIn | Sanari [doc_014]
+Corilo | makes | Keseko [doc_006]
+
+Documents:
+[doc_006] Toreko employs a person named Talina. Renari is a city in the country of Selina. Fenora leads the company Davina. Corilo manufactures the product Keseko.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_004,vector,Who leads Norina?,False,1,,I don't know,True,True,False,False,8.457978432008531,5,[],"[""doc_013"", ""doc_014"", ""doc_009"", ""doc_005"", ""doc_006""]",,"Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_006] Toreko employs a person named Talina. Renari is a city in the country of Selina. Fenora leads the company Davina. Corilo manufactures the product Keseko."
+q_004,graph,Who leads Norina?,False,1,,I don't know,True,True,False,False,9.680869931005873,0,[],[],,
+q_004,hybrid,Who leads Norina?,False,1,,I don't know,True,True,False,False,15.009716232016217,5,[],"[""doc_013"", ""doc_014"", ""doc_009""]",,"Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava."
+q_005,vector,In which country is the company led by Meluma headquartered?,True,3,Selina,Fenari,False,False,False,False,8.81459524499951,4,"[""doc_009"", ""doc_012"", ""doc_007""]","[""doc_005"", ""doc_003"", ""doc_009"", ""doc_002"", ""doc_008""]",,"Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma."
+q_005,graph,In which country is the company led by Meluma headquartered?,True,3,Selina,I don't know,False,True,False,False,20.70144914003322,5,"[""doc_009"", ""doc_012"", ""doc_007""]","[""doc_012"", ""doc_007"", ""doc_009""]",,"Graph facts:
+Corava | headquarteredIn | Davuma [doc_012]
+Davuma | locatedIn | Selina [doc_007]
+Meluma | leads | Corava [doc_009]"
+q_005,hybrid,In which country is the company led by Meluma headquartered?,True,3,Selina,I don't know,False,True,False,False,25.069261509983335,5,"[""doc_009"", ""doc_012"", ""doc_007""]","[""doc_012"", ""doc_007"", ""doc_009"", ""doc_005"", ""doc_003""]",,"Graph facts:
+Corava | headquarteredIn | Davuma [doc_012]
+Davuma | locatedIn | Selina [doc_007]
+Meluma | leads | Corava [doc_009]
+
+Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava."
+q_006,vector,Who founded the company that makes Norilo?,False,2,,Lorilo,False,False,True,False,8.988979890942574,4,"[""doc_014""]","[""doc_014"", ""doc_015"", ""doc_005"", ""doc_010"", ""doc_002""]",,"Documents:
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_006,graph,Who founded the company that makes Norilo?,False,2,,I don't know,True,True,False,False,104.53628681303235,0,"[""doc_014""]",[],,
+q_006,hybrid,Who founded the company that makes Norilo?,False,2,,I don't know,True,True,False,False,120.57244484499097,5,"[""doc_014""]","[""doc_014"", ""doc_015"", ""doc_005""]",,"Graph facts:
+Davina | makes | Norilo [doc_014]
+
+Documents:
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo."
+q_007,vector,In which country is the company that employs Baleko headquartered?,True,3,Selina,Fenari,False,False,False,False,9.584396565973293,4,"[""doc_014"", ""doc_012"", ""doc_007""]","[""doc_005"", ""doc_003"", ""doc_002"", ""doc_014"", ""doc_011""]",,"Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko."
+q_007,graph,In which country is the company that employs Baleko headquartered?,True,3,Selina,I don't know,False,True,False,False,19.69792641501408,0,"[""doc_014"", ""doc_012"", ""doc_007""]",[],,
+q_007,hybrid,In which country is the company that employs Baleko headquartered?,True,3,Selina,I don't know,False,True,False,False,26.955065466987435,5,"[""doc_014"", ""doc_012"", ""doc_007""]","[""doc_005"", ""doc_003"", ""doc_002""]",,"Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_008,vector,Who founded the company led by Rivuma?,False,2,,I don't know,True,True,False,False,9.850307821005117,5,"[""doc_013""]","[""doc_012"", ""doc_001"", ""doc_014"", ""doc_007"", ""doc_003""]",,"Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina."
+q_008,graph,Who founded the company led by Rivuma?,False,2,,I don't know,True,True,False,False,15.34393866499886,0,"[""doc_013""]",[],,
+q_008,hybrid,Who founded the company led by Rivuma?,False,2,,I don't know,True,True,False,False,20.02698101301212,5,"[""doc_013""]","[""doc_012"", ""doc_001"", ""doc_014""]",,"Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo."
+q_009,vector,Which product is made by the company that employs Meleko?,True,2,Renora,I don't know,False,True,False,False,8.537517474964261,5,"[""doc_005"", ""doc_011""]","[""doc_005"", ""doc_002"", ""doc_009"", ""doc_015"", ""doc_012""]",,"Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo."
+q_009,graph,Which product is made by the company that employs Meleko?,True,2,Renora,Renora,True,False,False,False,18.47267654701136,3,"[""doc_005"", ""doc_011""]","[""doc_005"", ""doc_011""]",,"Graph facts:
+Meleko | worksFor | Taleko [doc_005]
+Taleko | makes | Renora [doc_011]"
+q_009,hybrid,Which product is made by the company that employs Meleko?,True,2,Renora,Renora,True,False,False,False,116.64370612398488,3,"[""doc_005"", ""doc_011""]","[""doc_005"", ""doc_011"", ""doc_002"", ""doc_009""]",,"Graph facts:
+Meleko | worksFor | Taleko [doc_005]
+Taleko | makes | Renora [doc_011]
+
+Documents:
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava."
+q_010,vector,Which product is made by the company founded by Zarava?,True,2,Torilo,Corora,False,False,False,False,11.32525162998354,3,"[""doc_004"", ""doc_009""]","[""doc_012"", ""doc_005"", ""doc_014"", ""doc_004"", ""doc_002""]",,"Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_010,graph,Which product is made by the company founded by Zarava?,True,2,Torilo,Torilo,True,False,False,False,23.68924075597897,3,"[""doc_004"", ""doc_009""]","[""doc_009"", ""doc_004""]",,"Graph facts:
+Corora | makes | Torilo [doc_009]
+Zarava | founded | Corora [doc_004]"
+q_010,hybrid,Which product is made by the company founded by Zarava?,True,2,Torilo,Torilo,True,False,False,False,26.570337034005206,3,"[""doc_004"", ""doc_009""]","[""doc_009"", ""doc_004"", ""doc_012"", ""doc_005"", ""doc_014""]",,"Graph facts:
+Corora | makes | Torilo [doc_009]
+Zarava | founded | Corora [doc_004]
+
+Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo."
+q_011,vector,In which country is the company that makes Kesora headquartered?,True,3,Selina,I don't know,False,True,False,False,10.817489377048332,5,"[""doc_012"", ""doc_007"", ""doc_006""]","[""doc_012"", ""doc_008"", ""doc_003"", ""doc_010"", ""doc_015""]",,"Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo."
+q_011,graph,In which country is the company that makes Kesora headquartered?,True,3,Selina,I don't know,False,True,False,False,18.55261412000982,0,"[""doc_012"", ""doc_007"", ""doc_006""]",[],,
+q_011,hybrid,In which country is the company that makes Kesora headquartered?,True,3,Selina,I don't know,False,True,False,False,27.803464133059606,5,"[""doc_012"", ""doc_007"", ""doc_006""]","[""doc_012"", ""doc_008"", ""doc_003""]",,"Graph facts:
+Rivora | makes | Kesora [doc_012]
+
+Documents:
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina."
+q_012,vector,Which country is the city of Zaruma in?,True,1,Fenari,Fenari,True,False,False,False,8.052985757007264,4,"[""doc_004""]","[""doc_004"", ""doc_013"", ""doc_012"", ""doc_005"", ""doc_010""]",,"Documents:
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko."
+q_012,graph,Which country is the city of Zaruma in?,True,1,Fenari,I don't know,False,True,False,False,11.423471748945303,0,"[""doc_004""]",[],,
+q_012,hybrid,Which country is the city of Zaruma in?,True,1,Fenari,Fenari,True,False,False,False,18.01097129296977,4,"[""doc_004""]","[""doc_004"", ""doc_013"", ""doc_012""]",,"Documents:
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo."
+q_013,vector,In which country is the company that employs Riveko headquartered?,True,3,Selina,Fenari,False,False,False,False,9.678674227034207,4,"[""doc_012"", ""doc_005"", ""doc_006""]","[""doc_001"", ""doc_012"", ""doc_003"", ""doc_005"", ""doc_011""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko."
+q_013,graph,In which country is the company that employs Riveko headquartered?,True,3,Selina,I don't know,False,True,False,False,17.106471567007247,0,"[""doc_012"", ""doc_005"", ""doc_006""]",[],,
+q_013,hybrid,In which country is the company that employs Riveko headquartered?,True,3,Selina,Fenari,False,False,False,False,23.71778952103341,4,"[""doc_012"", ""doc_005"", ""doc_006""]","[""doc_001"", ""doc_012"", ""doc_003""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina."
+q_014,vector,Who leads the company that makes Mirina?,True,2,Velari,Velari,True,False,False,False,103.53298787097447,3,"[""doc_013"", ""doc_001""]","[""doc_013"", ""doc_012"", ""doc_014"", ""doc_001"", ""doc_005""]",,"Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo."
+q_014,graph,Who leads the company that makes Mirina?,True,2,Velari,I don't know,False,True,False,False,22.973211496020667,0,"[""doc_013"", ""doc_001""]",[],,
+q_014,hybrid,Who leads the company that makes Mirina?,True,2,Velari,I don't know,False,True,False,False,31.553364482999314,5,"[""doc_013"", ""doc_001""]","[""doc_013"", ""doc_012"", ""doc_014""]",,"Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo."
+q_015,vector,Who founded the company led by Velari?,False,2,,I don't know,True,True,False,False,9.225733280007262,5,"[""doc_001""]","[""doc_001"", ""doc_009"", ""doc_010"", ""doc_015"", ""doc_008""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma."
+q_015,graph,Who founded the company led by Velari?,False,2,,I don't know,True,True,False,False,16.151285793981515,0,"[""doc_001""]",[],,
+q_015,hybrid,Who founded the company led by Velari?,False,2,,I don't know,True,True,False,False,21.305868295021355,5,"[""doc_001""]","[""doc_001"", ""doc_009"", ""doc_010""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko."
+q_016,vector,Who founded the company led by Pelora?,True,2,Zarava,I don't know,False,True,False,False,9.04149014200084,5,"[""doc_007"", ""doc_004""]","[""doc_009"", ""doc_010"", ""doc_002"", ""doc_015"", ""doc_012""]",,"Documents:
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo."
+q_016,graph,Who founded the company led by Pelora?,True,2,Zarava,I don't know,False,True,False,False,18.501852878951468,0,"[""doc_007"", ""doc_004""]",[],,
+q_016,hybrid,Who founded the company led by Pelora?,True,2,Zarava,I don't know,False,True,False,False,26.29303538997192,5,"[""doc_007"", ""doc_004""]","[""doc_007"", ""doc_009"", ""doc_010"", ""doc_002""]",,"Graph facts:
+Pelora | leads | Corora [doc_007]
+
+Documents:
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_017,vector,In which country is the company that makes Coreko headquartered?,False,3,,I don't know,True,True,False,False,8.490003231912851,5,[],"[""doc_010"", ""doc_002"", ""doc_005"", ""doc_014"", ""doc_011""]",,"Documents:
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko."
+q_017,graph,In which country is the company that makes Coreko headquartered?,False,3,,I don't know,True,True,False,False,15.849716007942334,0,[],[],,
+q_017,hybrid,In which country is the company that makes Coreko headquartered?,False,3,,I don't know,True,True,False,False,23.708143991942052,5,[],"[""doc_010"", ""doc_002"", ""doc_005""]",,"Documents:
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo."
+q_018,vector,Which company does Mirava work for?,True,1,Kesari,I don't know,False,True,False,False,15.903224507987034,5,"[""doc_009""]","[""doc_001"", ""doc_014"", ""doc_005"", ""doc_012"", ""doc_002""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina."
+q_018,graph,Which company does Mirava work for?,True,1,Kesari,I don't know,False,True,False,False,9.812284907966387,0,"[""doc_009""]",[],,
+q_018,hybrid,Which company does Mirava work for?,True,1,Kesari,I don't know,False,True,False,False,16.451244244992267,5,"[""doc_009""]","[""doc_001"", ""doc_014"", ""doc_005""]",,"Documents:
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo."
+q_019,vector,In which city is the company led by Rivuma headquartered?,True,2,Sanari,I don't know,False,True,False,False,13.959306041011587,5,"[""doc_013"", ""doc_002""]","[""doc_003"", ""doc_001"", ""doc_007"", ""doc_012"", ""doc_008""]",,"Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari.
+[doc_012] Zarina employs a person named Riveko. The product Kesora is made by Rivora. The city of Davuma hosts the headquarters of the company Corava. Pelava leads the company Corilo.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma."
+q_019,graph,In which city is the company led by Rivuma headquartered?,True,2,Sanari,I don't know,False,True,False,False,117.36973065306665,0,"[""doc_013"", ""doc_002""]",[],,
+q_019,hybrid,In which city is the company led by Rivuma headquartered?,True,2,Sanari,I don't know,False,True,False,False,121.22461899701739,5,"[""doc_013"", ""doc_002""]","[""doc_003"", ""doc_001"", ""doc_007""]",,"Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari."
+q_020,vector,In which country is the company led by Fenora headquartered?,True,3,Rivari,I don't know,False,True,False,False,7.636928990017623,5,"[""doc_006"", ""doc_001"", ""doc_015""]","[""doc_003"", ""doc_004"", ""doc_001"", ""doc_002"", ""doc_005""]",,"Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo."
+q_020,graph,In which country is the company led by Fenora headquartered?,True,3,Rivari,I don't know,False,True,False,False,22.690879617002793,0,"[""doc_006"", ""doc_001"", ""doc_015""]",[],,
+q_020,hybrid,In which country is the company led by Fenora headquartered?,True,3,Rivari,I don't know,False,True,False,False,31.15489921194967,5,"[""doc_006"", ""doc_001"", ""doc_015""]","[""doc_001"", ""doc_006"", ""doc_003"", ""doc_004""]",,"Graph facts:
+Davina | headquarteredIn | Kesilo [doc_001]
+Fenora | leads | Davina [doc_006]
+
+Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_004] The country Fenari contains the city Zaruma. Zarava founded the company Corora. The leader of Rivora is a person named Mirilo. Sanora works for the company Rivora.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina."
+q_021,vector,Who founded the company Renava?,False,1,,I don't know,True,True,False,False,9.30552109197015,5,[],"[""doc_003"", ""doc_008"", ""doc_011"", ""doc_007"", ""doc_014""]",,"Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo."
+q_021,graph,Who founded the company Renava?,False,1,,I don't know,True,True,False,False,15.216250470955856,0,[],[],,
+q_021,hybrid,Who founded the company Renava?,False,1,,I don't know,True,True,False,False,21.70574410900008,5,[],"[""doc_003"", ""doc_008"", ""doc_011""]",,"Documents:
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko."
+q_022,vector,Where are the headquarters of Lorina?,True,1,Zaruma,Zaruma,True,False,False,False,9.331944175006356,4,"[""doc_013""]","[""doc_013"", ""doc_008"", ""doc_003"", ""doc_002"", ""doc_001""]",,"Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina.
+[doc_002] Melora works for the company Davina. The product Loreko is made by Toreko. Veleko has its headquarters in the city of Sanari. Balava founded the company Lorina.
+[doc_001] Davina has its headquarters in the city of Kesilo. Riveto works for the company Corora. Velari does not lead Rivora. The product Corari is made by Renava. Velari leads the company Zarina."
+q_022,graph,Where are the headquarters of Lorina?,True,1,Zaruma,I don't know,False,True,False,False,13.570586714951787,0,"[""doc_013""]",[],,
+q_022,hybrid,Where are the headquarters of Lorina?,True,1,Zaruma,Zaruma,True,False,False,False,23.959264801000245,4,"[""doc_013""]","[""doc_002"", ""doc_003"", ""doc_013"", ""doc_007"", ""doc_008""]",,"Graph facts:
+Balava | founded | Lorina [doc_002]
+Balina | worksFor | Lorina [doc_003]
+Lorina | headquarteredIn | Zaruma [doc_013]
+Lorina | makes | Reneto [doc_007]
+Talora | leads | Lorina [doc_008]
+
+Documents:
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_008] Renava employs a person named Peluma. The leader of Lorina is a person named Talora. The product Davari is made by Veleko. Kesari has its headquarters in the city of Zaruma.
+[doc_003] Renava has its headquarters in the city of Davuma. Balora is a city in the country of Fenari. Melina leads the company Kesari. Balora is not located in Rivari. Balina works for the company Lorina."
+q_023,vector,In which country is the company founded by Pelilo headquartered?,True,3,Fenari,I don't know,False,True,False,False,10.389526382961776,5,"[""doc_009"", ""doc_013"", ""doc_003""]","[""doc_010"", ""doc_009"", ""doc_015"", ""doc_014"", ""doc_007""]",,"Documents:
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_014] Lorilo founded the company Rivora. Corava employs a person named Baleko. The product Norilo is made by Davina. The city of Sanari hosts the headquarters of the company Corilo.
+[doc_007] The product Reneto is made by Lorina. The city of Renari hosts the headquarters of the company Rivora. Pelora leads the company Corora. The country Selina contains the city Davuma. Davuma is not located in Rivari."
+q_023,graph,In which country is the company founded by Pelilo headquartered?,True,3,Fenari,I don't know,False,True,False,False,123.87464580801316,5,"[""doc_009"", ""doc_013"", ""doc_003""]","[""doc_003"", ""doc_009"", ""doc_013""]",,"Graph facts:
+Balora | locatedIn | Fenari [doc_003]
+Pelilo | founded | Taleko [doc_009]
+Taleko | headquarteredIn | Balora [doc_013]"
+q_023,hybrid,In which country is the company founded by Pelilo headquartered?,True,3,Fenari,I don't know,False,True,False,False,125.35814818606013,5,"[""doc_009"", ""doc_013"", ""doc_003""]","[""doc_003"", ""doc_009"", ""doc_013"", ""doc_010"", ""doc_015""]",,"Graph facts:
+Balora | locatedIn | Fenari [doc_003]
+Pelilo | founded | Taleko [doc_009]
+Taleko | headquarteredIn | Balora [doc_013]
+
+Documents:
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko.
+[doc_009] Meluma does not lead Toreko. Kesari employs a person named Mirava. Pelilo founded the company Taleko. Corora manufactures the product Torilo. Meluma leads the company Corava.
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo."
+q_024,vector,Which city hosts the headquarters of the company that makes Taleto?,True,2,Zaruma,Balora,False,False,False,False,9.05002186394995,3,"[""doc_015"", ""doc_008""]","[""doc_015"", ""doc_011"", ""doc_013"", ""doc_005"", ""doc_010""]",,"Documents:
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko.
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora.
+[doc_005] Meleko works for the company Taleko. Corava manufactures the product Baluma. Veleko employs a person named Veluma. Zarina has its headquarters in the city of Renari. Meleko does not work for Corilo.
+[doc_010] The city of Kesilo hosts the headquarters of the company Corora. The company Corilo was founded by Torora. Pelina leads the company Taleko. The company Corava was founded by Seleko."
+q_024,graph,Which city hosts the headquarters of the company that makes Taleto?,True,2,Zaruma,Zaruma,True,False,False,False,20.639529029023834,4,"[""doc_015"", ""doc_008""]","[""doc_008"", ""doc_015""]",,"Graph facts:
+Kesari | headquarteredIn | Zaruma [doc_008]
+Kesari | makes | Taleto [doc_015]"
+q_024,hybrid,Which city hosts the headquarters of the company that makes Taleto?,True,2,Zaruma,Balora,False,False,False,False,21.054015546047594,3,"[""doc_015"", ""doc_008""]","[""doc_008"", ""doc_015"", ""doc_011"", ""doc_013""]",,"Graph facts:
+Kesari | headquarteredIn | Zaruma [doc_008]
+Kesari | makes | Taleto [doc_015]
+
+Documents:
+[doc_015] The product Taleto is made by Kesari. Selora leads the company Toreko. Selora does not lead Corilo. Kesilo is a city in the country of Rivari. Velina works for the company Corilo.
+[doc_011] The product Renora is made by Taleko. Toreko does not have its headquarters in Renari. Sanari is a city in the country of Rivari. Melilo leads the company Renava. The city of Balora hosts the headquarters of the company Toreko.
+[doc_013] The leader of Veleko is a person named Rivuma. Lorina has its headquarters in the city of Zaruma. The product Mirina is made by Zarina. Lorina does not have its headquarters in Sanari. Taleko has its headquarters in the city of Balora."

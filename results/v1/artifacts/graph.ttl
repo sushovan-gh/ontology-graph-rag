@@ -1,0 +1,227 @@
+@prefix ex: <https://example.org/ontology-graph-rag#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:entity_08084161ae4e43a0e9721441 a ex:Person ;
+    rdfs:label "Pelora" ;
+    ex:leads ex:entity_08b097f3a90e14ba3d7a0dad .
+
+ex:entity_1b844f4fb6c6d93944ff2fd5 a ex:Company ;
+    rdfs:label "Kesari" ;
+    ex:headquarteredIn ex:entity_908612754f369c27efcdf13e ;
+    ex:makes ex:entity_89f5886d91bfc6461fdaa709 .
+
+ex:entity_1b87ab79065e98581cb61fd1 a ex:Product ;
+    rdfs:label "Davari" .
+
+ex:entity_1deb8f738baffba2f5cc6459 a ex:Person ;
+    rdfs:label "Meluma" ;
+    ex:leads ex:entity_66ac37eefdc1eeee1a9a49e8 .
+
+ex:entity_1e1d5425a7dd2da943eecdf2 a ex:Person ;
+    rdfs:label "Talora" ;
+    ex:leads ex:entity_06fb9dcdab141b4e89735899 .
+
+ex:entity_213fabfd43c2b08fd5637e50 a ex:Person ;
+    rdfs:label "Rivuma" .
+
+ex:entity_300bd2d72f7c7e39d95330e2 a ex:Person ;
+    rdfs:label "Zarava" ;
+    ex:founded ex:entity_08b097f3a90e14ba3d7a0dad .
+
+ex:entity_3061ffe7d7c2c2d9ba20ec5a a ex:Person ;
+    rdfs:label "Peluma" ;
+    ex:worksFor ex:entity_3cce66b0b4751bbb8dbcfb57 .
+
+ex:entity_3376cdd21369ee789e1ec6be a ex:Person ;
+    rdfs:label "Melora" ;
+    ex:worksFor ex:entity_febc42fabd995c2cc1983283 .
+
+ex:entity_401743abe1854c1cce544577 a ex:Person ;
+    rdfs:label "Mirava" .
+
+ex:entity_50a0c88f6b5088fc95e8e9c7 a ex:Person ;
+    rdfs:label "Balina" ;
+    ex:worksFor ex:entity_06fb9dcdab141b4e89735899 .
+
+ex:entity_5ca90cd16403201f1ec947ad a ex:Person ;
+    rdfs:label "Riveko" .
+
+ex:entity_62d0467568a2073b3d6bc425 a ex:Person ;
+    rdfs:label "Sanora" ;
+    ex:worksFor ex:entity_02e53f14fc6a83eebb95058c .
+
+ex:entity_6446067e63ad7022881551c1 a ex:Person ;
+    rdfs:label "Talina" .
+
+ex:entity_6ac50067ee569b3d01d82b97 a ex:City ;
+    rdfs:label "Renari" ;
+    ex:locatedIn ex:entity_17bc3a6bbef92128462417a0 .
+
+ex:entity_6c3391e8c548580a2166ed12 a ex:Person ;
+    rdfs:label "Pelava" ;
+    ex:leads ex:entity_25fd189531447e21a013621a .
+
+ex:entity_6f3c04c7c2ba049ba49c803a a ex:Person ;
+    rdfs:label "Fenora" ;
+    ex:leads ex:entity_febc42fabd995c2cc1983283 .
+
+ex:entity_7236e7ba3e493328145f0512 a ex:Person ;
+    rdfs:label "Baleko" .
+
+ex:entity_73b3e15b6b26447db06cbae6 a ex:Person ;
+    rdfs:label "Velina" ;
+    ex:worksFor ex:entity_25fd189531447e21a013621a .
+
+ex:entity_77b4b10cc23eec13fc594b04 a ex:Person ;
+    rdfs:label "Lorilo" ;
+    ex:founded ex:entity_02e53f14fc6a83eebb95058c .
+
+ex:entity_89947c8d43523c69bc994fd4 a ex:Person ;
+    rdfs:label "Velari" .
+
+ex:entity_8b29f447cf6734b6c7769038 a ex:Person ;
+    rdfs:label "Selora" ;
+    ex:leads ex:entity_617393c9d34e38f6d0c50bf9 .
+
+ex:entity_9479005d48d2b71a13ad97d7 a ex:Person ;
+    rdfs:label "Torora" ;
+    ex:founded ex:entity_25fd189531447e21a013621a .
+
+ex:entity_9ce04e473820ecaca76e57df a ex:Person ;
+    rdfs:label "Pelina" .
+
+ex:entity_aad4470f2de0b262fe2ed3eb a ex:Person ;
+    rdfs:label "Mirilo" ;
+    ex:leads ex:entity_02e53f14fc6a83eebb95058c .
+
+ex:entity_ac8dd7ba7761003d529bd96e a ex:Person ;
+    rdfs:label "Veluma" .
+
+ex:entity_af5bd39ee466c0fded85befc a ex:Person ;
+    rdfs:label "Balava" ;
+    ex:founded ex:entity_06fb9dcdab141b4e89735899 .
+
+ex:entity_d6c0819df6f6ac89d060a85d a ex:Country ;
+    rdfs:label "Rivari" .
+
+ex:entity_dbc2a415b4683b2e1a223d11 a ex:Person ;
+    rdfs:label "Melina" .
+
+ex:entity_dce4a9effeed00e329546889 a ex:Person ;
+    rdfs:label "Riveto" ;
+    ex:worksFor ex:entity_08b097f3a90e14ba3d7a0dad .
+
+ex:entity_dd962af79261deb3917965b8 a ex:Person ;
+    rdfs:label "Pelilo" ;
+    ex:founded ex:entity_6e31e8bd12cb2588915f1ce9 .
+
+ex:entity_f1402aa99e84f9bef0ec804b a ex:Person ;
+    rdfs:label "Meleko" ;
+    ex:worksFor ex:entity_6e31e8bd12cb2588915f1ce9 .
+
+ex:entity_f1ac4f829bf9942461ddce1f a ex:Person ;
+    rdfs:label "Seleko" .
+
+ex:entity_f4f366251ad0cc229faa603d a ex:Product ;
+    rdfs:label "Mirina" .
+
+ex:entity_fcf401138773d154be00159b a ex:Person ;
+    rdfs:label "Melilo" .
+
+ex:entity_1890751a2844a01fdbded046 a ex:Product ;
+    rdfs:label "Baluma" .
+
+ex:entity_19f7e648da0d0c481e025057 a ex:Product ;
+    rdfs:label "Torilo" .
+
+ex:entity_1cbb4daf3db8dc2c84345473 a ex:Product ;
+    rdfs:label "Loreko" .
+
+ex:entity_31047865a52f29e71d13e872 a ex:Product ;
+    rdfs:label "Norilo" .
+
+ex:entity_3cce66b0b4751bbb8dbcfb57 a ex:Company ;
+    rdfs:label "Renava" ;
+    ex:headquarteredIn ex:entity_46fee2d2b40e90e9b71cac68 ;
+    ex:makes ex:entity_b9066bef046c32673f3ffb7c .
+
+ex:entity_51d3ffd92757606e80470eb6 a ex:Product ;
+    rdfs:label "Reneto" .
+
+ex:entity_530674cbe74061699c15c97e a ex:City ;
+    rdfs:label "Sanari" .
+
+ex:entity_58f32b144ce2cc1a82201772 a ex:Product ;
+    rdfs:label "Renora" .
+
+ex:entity_5bc5ecfd1bc05c44c5736fa0 a ex:Country ;
+    rdfs:label "Fenari" .
+
+ex:entity_617393c9d34e38f6d0c50bf9 a ex:Company ;
+    rdfs:label "Toreko" ;
+    ex:headquarteredIn ex:entity_3bea6426f3bde92dca6506c3 ;
+    ex:makes ex:entity_1cbb4daf3db8dc2c84345473 .
+
+ex:entity_66ac37eefdc1eeee1a9a49e8 a ex:Company ;
+    rdfs:label "Corava" ;
+    ex:headquarteredIn ex:entity_46fee2d2b40e90e9b71cac68 ;
+    ex:makes ex:entity_1890751a2844a01fdbded046 .
+
+ex:entity_89f2cf4edd0a37edcd956501 a ex:Product ;
+    rdfs:label "Keseko" .
+
+ex:entity_89f5886d91bfc6461fdaa709 a ex:Product ;
+    rdfs:label "Taleto" .
+
+ex:entity_b9066bef046c32673f3ffb7c a ex:Product ;
+    rdfs:label "Corari" .
+
+ex:entity_bbc57ec345a23610887f7218 a ex:Product ;
+    rdfs:label "Kesora" .
+
+ex:entity_17bc3a6bbef92128462417a0 a ex:Country ;
+    rdfs:label "Selina" .
+
+ex:entity_3bea6426f3bde92dca6506c3 a ex:City ;
+    rdfs:label "Balora" ;
+    ex:locatedIn ex:entity_5bc5ecfd1bc05c44c5736fa0 .
+
+ex:entity_46fee2d2b40e90e9b71cac68 a ex:City ;
+    rdfs:label "Davuma" ;
+    ex:locatedIn ex:entity_17bc3a6bbef92128462417a0 .
+
+ex:entity_6e31e8bd12cb2588915f1ce9 a ex:Company ;
+    rdfs:label "Taleko" ;
+    ex:headquarteredIn ex:entity_3bea6426f3bde92dca6506c3 ;
+    ex:makes ex:entity_58f32b144ce2cc1a82201772 .
+
+ex:entity_908612754f369c27efcdf13e a ex:City ;
+    rdfs:label "Zaruma" .
+
+ex:entity_9301a3dab66b5d6b9eb9b42e a ex:City ;
+    rdfs:label "Kesilo" .
+
+ex:entity_febc42fabd995c2cc1983283 a ex:Company ;
+    rdfs:label "Davina" ;
+    ex:headquarteredIn ex:entity_9301a3dab66b5d6b9eb9b42e ;
+    ex:makes ex:entity_31047865a52f29e71d13e872 .
+
+ex:entity_02e53f14fc6a83eebb95058c a ex:Company ;
+    rdfs:label "Rivora" ;
+    ex:makes ex:entity_bbc57ec345a23610887f7218 .
+
+ex:entity_06fb9dcdab141b4e89735899 a ex:Company ;
+    rdfs:label "Lorina" ;
+    ex:headquarteredIn ex:entity_908612754f369c27efcdf13e ;
+    ex:makes ex:entity_51d3ffd92757606e80470eb6 .
+
+ex:entity_08b097f3a90e14ba3d7a0dad a ex:Company ;
+    rdfs:label "Corora" ;
+    ex:headquarteredIn ex:entity_9301a3dab66b5d6b9eb9b42e ;
+    ex:makes ex:entity_19f7e648da0d0c481e025057 .
+
+ex:entity_25fd189531447e21a013621a a ex:Company ;
+    rdfs:label "Corilo" ;
+    ex:headquarteredIn ex:entity_530674cbe74061699c15c97e ;
+    ex:makes ex:entity_89f2cf4edd0a37edcd956501 .
+

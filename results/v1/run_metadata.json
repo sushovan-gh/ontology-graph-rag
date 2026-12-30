@@ -1,0 +1,17 @@
+{
+  "finished_utc": "2026-12-30T07:49:52.862650+00:00",
+  "hardware": "CPU-only",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "primary_model": "qwen2.5:7b-instruct",
+  "embedding_model": "nomic-embed-text",
+  "documents": 15,
+  "questions": 24,
+  "dataset_fingerprint": "93afe2b1c315093380df3ded888c27e5ad089e4e4e6d0708600bf2ad91c36eae",
+  "embedding_index_s": 7.785846995015163,
+  "current_invocation_s": 5038.972054684011,
+  "cached_chat_calls": 4,
+  "failed_chat_calls": 0,
+  "chat_calls": 100,
+  "ablations": true
+}

@@ -1,0 +1,25 @@
+pipeline,metric,label,v1_main,v2_main,v2_heldout
+vector,answer_accuracy,Accuracy (all),0.3333333333333333,0.9583333333333334,0.9166666666666666
+vector,answerable_accuracy,Answerable accuracy,0.16666666666666666,1.0,0.875
+vector,multi_hop_accuracy,Multi-hop accuracy,0.07142857142857142,1.0,0.8333333333333334
+vector,accuracy_3_hop,3-hop accuracy,0.0,1.0,1.0
+vector,false_refusal_rate,False refusal,0.5,0.0,0.0
+vector,hallucination_rate,Hallucination,0.16666666666666666,0.16666666666666666,0.0
+vector,evidence_recall,Evidence recall,0.4259259259259259,1.0,1.0
+vector,latency_p50_s,Latency p50 (s),9.225733280007262,31.06017225200776,26.02163880696753
+graph,answer_accuracy,Accuracy (all),0.375,0.8333333333333334,0.9166666666666666
+graph,answerable_accuracy,Answerable accuracy,0.16666666666666666,0.7777777777777778,0.875
+graph,multi_hop_accuracy,Multi-hop accuracy,0.21428571428571427,0.8571428571428571,0.8333333333333334
+graph,accuracy_3_hop,3-hop accuracy,0.0,0.7142857142857143,1.0
+graph,false_refusal_rate,False refusal,0.8333333333333334,0.2222222222222222,0.125
+graph,hallucination_rate,Hallucination,0.0,0.0,0.0
+graph,evidence_recall,Evidence recall,0.2777777777777778,0.7777777777777778,0.875
+graph,latency_p50_s,Latency p50 (s),18.47267654701136,17.10964200802846,14.825285149971023
+hybrid,answer_accuracy,Accuracy (all),0.4583333333333333,0.875,0.9166666666666666
+hybrid,answerable_accuracy,Answerable accuracy,0.2777777777777778,0.8333333333333334,1.0
+hybrid,multi_hop_accuracy,Multi-hop accuracy,0.21428571428571427,0.7857142857142857,1.0
+hybrid,accuracy_3_hop,3-hop accuracy,0.0,1.0,1.0
+hybrid,false_refusal_rate,False refusal,0.6111111111111112,0.0,0.0
+hybrid,hallucination_rate,Hallucination,0.0,0.0,0.25
+hybrid,evidence_recall,Evidence recall,0.5833333333333334,1.0,1.0
+hybrid,latency_p50_s,Latency p50 (s),25.069261509983335,47.25849927094532,51.10682834504405
