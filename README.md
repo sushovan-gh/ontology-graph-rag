@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/sushovan-gh/ontology-graph-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/sushovan-gh/ontology-graph-rag/actions/workflows/ci.yml) ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-000000?logo=ollama&logoColor=white) ![RDFlib](https://img.shields.io/badge/RDFlib-7.6.0-4B8BBE) ![uv](https://img.shields.io/badge/uv-Package%20Manager-DE5FE9) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
+![Ontology GraphRAG before and after retrieval fixes: accuracy on 24 questions rose from 33.3% to 95.8% for vector-based search, 37.5% to 83.3% for graph RAG, and 45.8% to 87.5% for hybrid. Graph RAG had the lowest improved median latency, 17.1 CPU seconds.](docs/assets/hero.png)
+
 > Part of my [AI engineering portfolio](https://github.com/sushovan-gh).
 
 Does turning documents into an ontology-checked knowledge graph help a local LLM answer multi-hop questions and say "I don't know"? This benchmark compares three pipelines on the same documents: **vector RAG**, **graph RAG** over an RDF graph, and a **hybrid** of the two. A local model extracts typed facts, an ontology decides which facts enter the graph, and all inference runs through Ollama with no API keys.
